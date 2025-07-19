@@ -24,11 +24,12 @@
         <section id="about">
             <h1>Your Name</h1>
             <p>Brief introduction about yourself. Your profession, interests, and what you are passionate about.</p>
+            <a href="resume.pdf" class="btn-download" download target="_blank">Download Resume (PDF)</a>
         </section>
         <section id="experience">
             <h2>Experience</h2>
-            <div class="timeline">
-                <div class="timeline-item">
+            <div class="card-list timeline">
+                <div class="card timeline-item">
                     <h3>Company Name</h3>
                     <span>Role | Year - Year</span>
                     <p>Short description of your role and achievements.</p>
@@ -38,22 +39,46 @@
         </section>
         <section id="education">
             <h2>Education</h2>
-            <ul>
-                <li>
+            <div class="card-list">
+                <div class="card">
                     <strong>Degree</strong> - Institution Name (Year)
                     <p>Brief details or achievements.</p>
-                </li>
+                </div>
                 <!-- Add more education items as needed -->
-            </ul>
+            </div>
         </section>
         <section id="projects">
             <h2>Projects</h2>
-            <div class="projects-list">
-                <div class="project-item">
-                    <h3>Project Title</h3>
-                    <p>Short project description.</p>
-                    <a href="#" target="_blank">GitHub</a> |
-                    <a href="#" target="_blank">Demo</a>
+            <div class="card-list projects-list">
+                <div class="card project-item">
+                    <div class="project-icon">
+                        <!-- Example SVG icon for e-commerce -->
+                        <svg width="48" height="48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="12" fill="url(#grad1)"/><path d="M16 34c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm16 0c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zM18.31 28l.94-2h10.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49a1 1 0 0 0-.88-1.48H15.21l-.94-2H8v2h4l7.6 15.59c.14.28.43.41.7.41.09 0 .18-.01.27-.04.38-.1.63-.48.53-.86L18.31 28z" fill="#fff"/><defs><linearGradient id="grad1" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop stop-color="#7b2ff2"/><stop offset="1" stop-color="#f357a8"/></linearGradient></defs></svg>
+                    </div>
+                    <h3>E-Commerce Platform</h3>
+                    <p>A full-stack e-commerce application built with React, Node.js, and MongoDB. Features include user authentication, product management, shopping cart, payment integration, and admin dashboard.</p>
+                    <a href="#" target="_blank">Code</a> |
+                    <a href="#" target="_blank">Live Demo</a>
+                </div>
+                <div class="card project-item">
+                    <div class="project-icon">
+                        <!-- Example SVG icon for task management -->
+                        <svg width="48" height="48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="12" fill="url(#grad2)"/><path d="M24 14a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1 15l-5-5 1.41-1.41L23 25.17l6.59-6.59L31 20l-8 9z" fill="#fff"/><defs><linearGradient id="grad2" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop stop-color="#7b2ff2"/><stop offset="1" stop-color="#f357a8"/></linearGradient></defs></svg>
+                    </div>
+                    <h3>Task Management App</h3>
+                    <p>A responsive task management application with real-time updates, drag-and-drop functionality, and team collaboration features. Built with React, Express.js, and Socket.io.</p>
+                    <a href="#" target="_blank">Code</a> |
+                    <a href="#" target="_blank">Live Demo</a>
+                </div>
+                <div class="card project-item">
+                    <div class="project-icon">
+                        <!-- Example SVG icon for analytics -->
+                        <svg width="48" height="48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="12" fill="url(#grad3)"/><path d="M16 32h4v-8h-4v8zm6 0h4V20h-4v12zm6 0h4v-4h-4v4z" fill="#fff"/><defs><linearGradient id="grad3" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop stop-color="#7b2ff2"/><stop offset="1" stop-color="#f357a8"/></linearGradient></defs></svg>
+                    </div>
+                    <h3>Data Analytics Dashboard</h3>
+                    <p>An interactive dashboard for visualizing business metrics and KPIs. Features include real-time data updates, customizable charts, and export functionality. Built with React, D3.js, and Python Flask.</p>
+                    <a href="#" target="_blank">Code</a> |
+                    <a href="#" target="_blank">Live Demo</a>
                 </div>
                 <!-- Add more project items as needed -->
             </div>
@@ -79,7 +104,7 @@
             <ul class="contact-list">
                 <li><a href="mailto:your.email@example.com">your.email@example.com</a></li>
                 <li><a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a></li>
-                <li><a href="https://github.com/yourusername" target="_blank">GitHub</a></li>
+                <li><a href="https://github.com/Prakhar0828" target="_blank">GitHub</a></li>
             </ul>
         </section>
     </main>
